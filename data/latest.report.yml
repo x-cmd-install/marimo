@@ -7,7 +7,7 @@ about:
   latestVersion: ""
   latestRelease: ""
   latestPrerelease: ""
-  collectedAt: 2026-12-01T18:47:57Z
+  collectedAt: 2026-12-03T00:04:55Z
 timeline:
   created: 
   lastCommit: 
@@ -24,51 +24,51 @@ popularity:
   issue: 0
 recent:
   last30d:
-    since: 2026-11-01
+    since: 2026-11-03
     release: 0
     mergedPR: 418
-    openPR: 66
-    closedIssue: 39
-    openIssue: 22
+    openPR: 53
+    closedIssue: 31
+    openIssue: 25
     commit: 0
   last60d:
-    since: 2026-10-02
+    since: 2026-10-04
     release: 0
-    mergedPR: 713
-    openPR: 76
-    closedIssue: 89
-    openIssue: 50
+    mergedPR: 746
+    openPR: 66
+    closedIssue: 86
+    openIssue: 52
     commit: 0
   last90d:
-    since: 2026-09-02
+    since: 2026-09-04
     release: 0
-    mergedPR: 914
-    openPR: 83
-    closedIssue: 144
+    mergedPR: 936
+    openPR: 73
+    closedIssue: 142
     openIssue: 72
     commit: 0
   last180d:
-    since: 2026-06-04
+    since: 2026-06-06
     release: 0
-    mergedPR: 1420
-    openPR: 87
-    closedIssue: 313
+    mergedPR: 1449
+    openPR: 77
+    closedIssue: 312
     openIssue: 156
     commit: 0
   last360d:
-    since: 2025-12-06
+    since: 2025-12-08
     release: 0
-    mergedPR: 2823
-    openPR: 89
-    closedIssue: 790
-    openIssue: 284
+    mergedPR: 2852
+    openPR: 79
+    closedIssue: 781
+    openIssue: 285
     commit: 0
   last720d:
-    since: 2024-12-11
+    since: 2024-12-13
     release: 0
-    mergedPR: 5289
-    openPR: 89
-    closedIssue: 1926
+    mergedPR: 5304
+    openPR: 79
+    closedIssue: 1921
     openIssue: 506
     commit: 0
 total:
@@ -83,37 +83,37 @@ graphqlErrors:
   - Although you appear to have the correct authorization credentials, the `marimo-team` organization has an IP allow list enabled, and your IP address is not permitted to access this resource.
 ---
 path: /home/runner/.x-repo/github.com/marimo-team/marimo
-collectedAt: 2026-12-01T18:48:18Z
+collectedAt: 2026-12-03T00:05:14Z
 loc:
   Python:
-    code: 493636
-    comments: 27228
-    blanks: 94078
-    files: 2501
+    code: 496731
+    comments: 27293
+    blanks: 94618
+    files: 2514
   TypeScript:
-    code: 180919
-    comments: 16773
-    blanks: 22267
-    files: 1284
+    code: 181533
+    comments: 16817
+    blanks: 22352
+    files: 1288
   Tsx:
-    code: 126846
-    comments: 5381
-    blanks: 11798
-    files: 750
+    code: 127222
+    comments: 5384
+    blanks: 11825
+    files: 753
   Yaml:
-    code: 35338
+    code: 35160
     comments: 43
-    blanks: 4319
+    blanks: 4255
     files: 13
   Json:
-    code: 5696
+    code: 5695
     comments: 0
     blanks: 4
     files: 102
   Css:
-    code: 5261
-    comments: 380
-    blanks: 982
+    code: 5089
+    comments: 376
+    blanks: 973
     files: 55
   JavaScript:
     code: 2936
@@ -141,9 +141,9 @@ loc:
     blanks: 6
     files: 36
   Makefile:
-    code: 151
-    comments: 56
-    blanks: 41
+    code: 165
+    comments: 57
+    blanks: 42
     files: 1
   Dockerfile:
     code: 38
@@ -167,8 +167,8 @@ loc:
     files: 1
   Markdown:
     code: 0
-    comments: 16298
-    blanks: 7070
+    comments: 16318
+    blanks: 7075
     files: 316
   Text:
     code: 0
@@ -176,9 +176,9 @@ loc:
     blanks: 1040
     files: 177
 total:
-  code: 857105
-  comments: 79729
-  blanks: 142649
-  files: 5296
+  code: 860861
+  comments: 79858
+  blanks: 143235
+  files: 5316
 ---
 
