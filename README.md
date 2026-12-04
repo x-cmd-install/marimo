@@ -12,13 +12,13 @@ x install marimo
 
 ## Code insight
 
-Total: **856,673** lines of code across **4670** files in the top 5 languages.
+Total: **861,989** lines of code across **4691** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 496,731 | 27,293 | 94,618 | 2514 |
-| TypeScript | 181,533 | 16,817 | 22,352 | 1288 |
-| Tsx | 127,222 | 5,384 | 11,825 | 753 |
+| Python | 498,351 | 27,274 | 94,861 | 2516 |
+| TypeScript | 182,524 | 16,855 | 22,445 | 1295 |
+| Tsx | 129,921 | 5,392 | 12,054 | 765 |
 | Yaml | 35,160 | 43 | 4,255 | 13 |
 | Json | 5,695 | 0 | 4 | 102 |
 
@@ -39,12 +39,12 @@ Total: **856,673** lines of code across **4670** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-03 | 0 | 418 | 53 | 31 | 25 | 0 |
-| last60d | 2026-10-04 | 0 | 746 | 66 | 86 | 52 | 0 |
-| 90d | 2026-09-04 | 0 | 936 | 73 | 142 | 72 | 0 |
-| last180d | 2026-06-06 | 0 | 1449 | 77 | 312 | 156 | 0 |
-| 360d | 2025-12-08 | 0 | 2852 | 79 | 781 | 285 | 0 |
-| last720d | 2024-12-13 | 0 | 5304 | 79 | 1921 | 506 | 0 |
+| 30d | 2026-11-04 | 0 | 431 | 44 | 30 | 26 | 0 |
+| last60d | 2026-10-05 | 0 | 775 | 57 | 86 | 54 | 0 |
+| 90d | 2026-09-05 | 0 | 975 | 65 | 143 | 74 | 0 |
+| last180d | 2026-06-07 | 0 | 1488 | 69 | 310 | 154 | 0 |
+| 360d | 2025-12-09 | 0 | 2887 | 71 | 780 | 287 | 0 |
+| last720d | 2024-12-14 | 0 | 5340 | 71 | 1918 | 508 | 0 |
 
 ## Improve this data
 
@@ -55,4 +55,4 @@ Install metadata for marimo lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261203.yml` · 2026-12-03T00:05:38Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T02:13:52Z._
