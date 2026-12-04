@@ -7,7 +7,7 @@ about:
   latestVersion: ""
   latestRelease: ""
   latestPrerelease: ""
-  collectedAt: 2026-12-03T00:04:55Z
+  collectedAt: 2026-12-04T02:12:55Z
 timeline:
   created: 
   lastCommit: 
@@ -24,52 +24,52 @@ popularity:
   issue: 0
 recent:
   last30d:
-    since: 2026-11-03
+    since: 2026-11-04
     release: 0
-    mergedPR: 418
-    openPR: 53
-    closedIssue: 31
-    openIssue: 25
+    mergedPR: 431
+    openPR: 44
+    closedIssue: 30
+    openIssue: 26
     commit: 0
   last60d:
-    since: 2026-10-04
+    since: 2026-10-05
     release: 0
-    mergedPR: 746
-    openPR: 66
+    mergedPR: 775
+    openPR: 57
     closedIssue: 86
-    openIssue: 52
+    openIssue: 54
     commit: 0
   last90d:
-    since: 2026-09-04
+    since: 2026-09-05
     release: 0
-    mergedPR: 936
-    openPR: 73
-    closedIssue: 142
-    openIssue: 72
+    mergedPR: 975
+    openPR: 65
+    closedIssue: 143
+    openIssue: 74
     commit: 0
   last180d:
-    since: 2026-06-06
+    since: 2026-06-07
     release: 0
-    mergedPR: 1449
-    openPR: 77
-    closedIssue: 312
-    openIssue: 156
+    mergedPR: 1488
+    openPR: 69
+    closedIssue: 310
+    openIssue: 154
     commit: 0
   last360d:
-    since: 2025-12-08
+    since: 2025-12-09
     release: 0
-    mergedPR: 2852
-    openPR: 79
-    closedIssue: 781
-    openIssue: 285
+    mergedPR: 2887
+    openPR: 71
+    closedIssue: 780
+    openIssue: 287
     commit: 0
   last720d:
-    since: 2024-12-13
+    since: 2024-12-14
     release: 0
-    mergedPR: 5304
-    openPR: 79
-    closedIssue: 1921
-    openIssue: 506
+    mergedPR: 5340
+    openPR: 71
+    closedIssue: 1918
+    openIssue: 508
     commit: 0
 total:
   release: 0
@@ -83,23 +83,23 @@ graphqlErrors:
   - Although you appear to have the correct authorization credentials, the `marimo-team` organization has an IP allow list enabled, and your IP address is not permitted to access this resource.
 ---
 path: /home/runner/.x-repo/github.com/marimo-team/marimo
-collectedAt: 2026-12-03T00:05:14Z
+collectedAt: 2026-12-04T02:13:27Z
 loc:
   Python:
-    code: 496731
-    comments: 27293
-    blanks: 94618
-    files: 2514
+    code: 498351
+    comments: 27274
+    blanks: 94861
+    files: 2516
   TypeScript:
-    code: 181533
-    comments: 16817
-    blanks: 22352
-    files: 1288
+    code: 182524
+    comments: 16855
+    blanks: 22445
+    files: 1295
   Tsx:
-    code: 127222
-    comments: 5384
-    blanks: 11825
-    files: 753
+    code: 129921
+    comments: 5392
+    blanks: 12054
+    files: 765
   Yaml:
     code: 35160
     comments: 43
@@ -111,9 +111,9 @@ loc:
     blanks: 4
     files: 102
   Css:
-    code: 5089
-    comments: 376
-    blanks: 973
+    code: 5093
+    comments: 382
+    blanks: 974
     files: 55
   JavaScript:
     code: 2936
@@ -121,9 +121,9 @@ loc:
     blanks: 239
     files: 17
   Html:
-    code: 634
+    code: 636
     comments: 31
-    blanks: 16
+    blanks: 17
     files: 12
   Sh:
     code: 621
@@ -167,8 +167,8 @@ loc:
     files: 1
   Markdown:
     code: 0
-    comments: 16318
-    blanks: 7075
+    comments: 16327
+    blanks: 7077
     files: 316
   Text:
     code: 0
@@ -176,9 +176,9 @@ loc:
     blanks: 1040
     files: 177
 total:
-  code: 860861
-  comments: 79858
-  blanks: 143235
-  files: 5316
+  code: 866180
+  comments: 79901
+  blanks: 143804
+  files: 5337
 ---
 
