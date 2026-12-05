@@ -12,15 +12,15 @@ x install marimo
 
 ## Code insight
 
-Total: **861,989** lines of code across **4691** files in the top 5 languages.
+Total: **863,621** lines of code across **4707** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 498,351 | 27,274 | 94,861 | 2516 |
-| TypeScript | 182,524 | 16,855 | 22,445 | 1295 |
-| Tsx | 129,921 | 5,392 | 12,054 | 765 |
-| Yaml | 35,160 | 43 | 4,255 | 13 |
-| Json | 5,695 | 0 | 4 | 102 |
+| Python | 499,101 | 27,224 | 95,003 | 2525 |
+| TypeScript | 183,343 | 16,867 | 22,493 | 1301 |
+| Tsx | 130,012 | 5,394 | 12,059 | 766 |
+| Yaml | 35,131 | 43 | 4,250 | 13 |
+| Json | 5,696 | 0 | 4 | 102 |
 
 ## Source
 
@@ -39,12 +39,20 @@ Total: **861,989** lines of code across **4691** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 0 | 431 | 44 | 30 | 26 | 0 |
-| last60d | 2026-10-05 | 0 | 775 | 57 | 86 | 54 | 0 |
-| 90d | 2026-09-05 | 0 | 975 | 65 | 143 | 74 | 0 |
-| last180d | 2026-06-07 | 0 | 1488 | 69 | 310 | 154 | 0 |
-| 360d | 2025-12-09 | 0 | 2887 | 71 | 780 | 287 | 0 |
-| last720d | 2024-12-14 | 0 | 5340 | 71 | 1918 | 508 | 0 |
+| 30d | 2026-11-05 | 0 | 415 | 39 | 29 | 25 | 0 |
+| last60d | 2026-10-06 | 0 | 774 | 52 | 87 | 52 | 0 |
+| 90d | 2026-09-06 | 0 | 982 | 62 | 145 | 73 | 0 |
+| last180d | 2026-06-08 | 0 | 1491 | 66 | 307 | 152 | 0 |
+| 360d | 2025-12-10 | 0 | 2883 | 68 | 780 | 283 | 0 |
+| last720d | 2024-12-15 | 0 | 5347 | 68 | 1919 | 506 | 0 |
+
+## Distribution status
+
+Reported by **27** distros on [repology.org](https://repology.org/project/marimo). **2** are ✅ on the latest upstream release, **25** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Nix unstable | `0.25.1` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -55,4 +63,4 @@ Install metadata for marimo lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T02:13:52Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T08:32:00Z._
