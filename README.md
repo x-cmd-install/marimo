@@ -12,13 +12,13 @@ x install marimo
 
 ## Code insight
 
-Total: **866,580** lines of code across **4726** files in the top 5 languages.
+Total: **866,618** lines of code across **4726** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 501,115 | 27,234 | 95,220 | 2536 |
-| TypeScript | 183,900 | 16,884 | 22,513 | 1307 |
-| Tsx | 130,428 | 5,384 | 12,080 | 768 |
+| Python | 501,117 | 27,233 | 95,223 | 2536 |
+| TypeScript | 183,900 | 16,875 | 22,507 | 1307 |
+| Tsx | 130,461 | 5,378 | 12,080 | 768 |
 | Yaml | 35,082 | 43 | 4,248 | 13 |
 | Json | 5,696 | 0 | 4 | 102 |
 
@@ -39,12 +39,20 @@ Total: **866,580** lines of code across **4726** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 0 | 343 | 51 | 27 | 29 | 0 |
-| last60d | 2026-10-11 | 0 | 772 | 63 | 82 | 52 | 0 |
-| 90d | 2026-09-11 | 0 | 973 | 73 | 138 | 74 | 0 |
-| last180d | 2026-06-13 | 0 | 1484 | 78 | 299 | 153 | 0 |
-| 360d | 2025-12-15 | 0 | 2875 | 80 | 773 | 282 | 0 |
-| last720d | 2024-12-20 | 0 | 5320 | 80 | 1904 | 507 | 0 |
+| 30d | 2026-11-11 | 0 | 347 | 60 | 28 | 33 | 0 |
+| last60d | 2026-10-12 | 0 | 773 | 72 | 81 | 55 | 0 |
+| 90d | 2026-09-12 | 0 | 982 | 82 | 139 | 76 | 0 |
+| last180d | 2026-06-14 | 0 | 1493 | 87 | 301 | 154 | 0 |
+| 360d | 2025-12-16 | 0 | 2877 | 89 | 775 | 283 | 0 |
+| last720d | 2024-12-21 | 0 | 5321 | 89 | 1907 | 507 | 0 |
+
+## Distribution status
+
+Reported by **27** distros on [repology.org](https://repology.org/project/marimo). **2** are ✅ on the latest upstream release, **25** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Nix unstable | `0.25.1` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -55,4 +63,4 @@ Install metadata for marimo lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T16:41:40Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T16:24:51Z._
