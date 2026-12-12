@@ -12,11 +12,11 @@ x install marimo
 
 ## Code insight
 
-Total: **866,618** lines of code across **4726** files in the top 5 languages.
+Total: **866,887** lines of code across **4728** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 501,117 | 27,233 | 95,223 | 2536 |
+| Python | 501,386 | 27,235 | 95,262 | 2538 |
 | TypeScript | 183,900 | 16,875 | 22,507 | 1307 |
 | Tsx | 130,461 | 5,378 | 12,080 | 768 |
 | Yaml | 35,082 | 43 | 4,248 | 13 |
@@ -39,12 +39,12 @@ Total: **866,618** lines of code across **4726** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 0 | 347 | 60 | 28 | 33 | 0 |
-| last60d | 2026-10-12 | 0 | 773 | 72 | 81 | 55 | 0 |
-| 90d | 2026-09-12 | 0 | 982 | 82 | 139 | 76 | 0 |
-| last180d | 2026-06-14 | 0 | 1493 | 87 | 301 | 154 | 0 |
-| 360d | 2025-12-16 | 0 | 2877 | 89 | 775 | 283 | 0 |
-| last720d | 2024-12-21 | 0 | 5321 | 89 | 1907 | 507 | 0 |
+| 30d | 2026-11-12 | 0 | 346 | 64 | 28 | 31 | 0 |
+| last60d | 2026-10-13 | 0 | 760 | 76 | 79 | 54 | 0 |
+| 90d | 2026-09-13 | 0 | 979 | 86 | 140 | 75 | 0 |
+| last180d | 2026-06-15 | 0 | 1486 | 91 | 299 | 152 | 0 |
+| 360d | 2025-12-17 | 0 | 2868 | 93 | 776 | 280 | 0 |
+| last720d | 2024-12-22 | 0 | 5324 | 93 | 1908 | 504 | 0 |
 
 ## Distribution status
 
@@ -63,4 +63,4 @@ Install metadata for marimo lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T16:24:51Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T15:24:01Z._
