@@ -39,20 +39,12 @@ Total: **866,887** lines of code across **4728** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 0 | 346 | 64 | 28 | 31 | 0 |
-| last60d | 2026-10-13 | 0 | 760 | 76 | 79 | 54 | 0 |
-| 90d | 2026-09-13 | 0 | 979 | 86 | 140 | 75 | 0 |
-| last180d | 2026-06-15 | 0 | 1486 | 91 | 299 | 152 | 0 |
-| 360d | 2025-12-17 | 0 | 2868 | 93 | 776 | 280 | 0 |
-| last720d | 2024-12-22 | 0 | 5324 | 93 | 1908 | 504 | 0 |
-
-## Distribution status
-
-Reported by **27** distros on [repology.org](https://repology.org/project/marimo). **2** are ✅ on the latest upstream release, **25** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Nix unstable | `0.25.1` | ⚠️ outdated |
+| 30d | 2026-11-13 | 0 | 312 | 64 | 26 | 31 | 0 |
+| last60d | 2026-10-14 | 0 | 747 | 74 | 79 | 53 | 0 |
+| 90d | 2026-09-14 | 0 | 965 | 86 | 140 | 75 | 0 |
+| last180d | 2026-06-16 | 0 | 1483 | 91 | 298 | 151 | 0 |
+| 360d | 2025-12-18 | 0 | 2862 | 93 | 772 | 280 | 0 |
+| last720d | 2024-12-23 | 0 | 5321 | 93 | 1908 | 504 | 0 |
 
 ## Improve this data
 
@@ -63,4 +55,4 @@ Install metadata for marimo lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T15:24:01Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T14:44:22Z._
