@@ -12,14 +12,14 @@ x install marimo
 
 ## Code insight
 
-Total: **873,292** lines of code across **4739** files in the top 5 languages.
+Total: **875,502** lines of code across **4745** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 505,781 | 27,181 | 95,817 | 2542 |
-| TypeScript | 185,284 | 16,936 | 22,629 | 1311 |
-| Tsx | 130,951 | 5,376 | 12,058 | 771 |
-| Yaml | 34,923 | 43 | 4,235 | 13 |
+| Python | 507,021 | 27,173 | 96,013 | 2543 |
+| TypeScript | 185,690 | 16,939 | 22,681 | 1315 |
+| Tsx | 131,479 | 5,378 | 12,091 | 772 |
+| Yaml | 34,959 | 43 | 4,244 | 13 |
 | Json | 5,696 | 0 | 4 | 102 |
 
 ## Source
@@ -39,12 +39,12 @@ Total: **873,292** lines of code across **4739** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 0 | 281 | 59 | 34 | 26 | 0 |
-| last60d | 2026-10-23 | 0 | 665 | 72 | 94 | 39 | 0 |
-| 90d | 2026-09-23 | 0 | 951 | 77 | 152 | 57 | 0 |
-| last180d | 2026-06-25 | 0 | 1492 | 81 | 330 | 126 | 0 |
-| 360d | 2025-12-27 | 0 | 2881 | 81 | 818 | 246 | 0 |
-| last720d | 2025-01-01 | 0 | 5361 | 81 | 1980 | 447 | 0 |
+| 30d | 2026-11-23 | 0 | 286 | 56 | 36 | 24 | 0 |
+| last60d | 2026-10-24 | 0 | 679 | 69 | 96 | 35 | 0 |
+| 90d | 2026-09-24 | 0 | 958 | 73 | 151 | 55 | 0 |
+| last180d | 2026-06-26 | 0 | 1497 | 78 | 331 | 124 | 0 |
+| 360d | 2025-12-28 | 0 | 2894 | 78 | 820 | 244 | 0 |
+| last720d | 2025-01-02 | 0 | 5374 | 78 | 1983 | 443 | 0 |
 
 ## Improve this data
 
@@ -55,4 +55,4 @@ Install metadata for marimo lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T07:46:04Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T06:54:33Z._
