@@ -39,12 +39,12 @@ Total: **875,264** lines of code across **4743** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 0 | 153 | 75 | 29 | 37 | 0 |
-| last60d | 2026-11-02 | 0 | 613 | 93 | 76 | 50 | 0 |
-| 90d | 2026-10-03 | 0 | 921 | 97 | 136 | 69 | 0 |
-| last180d | 2026-07-05 | 0 | 1479 | 102 | 313 | 136 | 0 |
-| 360d | 2026-01-06 | 0 | 2858 | 102 | 806 | 261 | 0 |
-| last720d | 2025-01-11 | 0 | 5345 | 102 | 1968 | 462 | 0 |
+| 30d | 2026-12-03 | 0 | 125 | 75 | 31 | 37 | 0 |
+| last60d | 2026-11-03 | 0 | 593 | 91 | 74 | 52 | 0 |
+| 90d | 2026-10-04 | 0 | 921 | 97 | 137 | 71 | 0 |
+| last180d | 2026-07-06 | 0 | 1476 | 102 | 314 | 137 | 0 |
+| 360d | 2026-01-07 | 0 | 2835 | 102 | 806 | 262 | 0 |
+| last720d | 2025-01-12 | 0 | 5343 | 102 | 1969 | 463 | 0 |
 
 ## Improve this data
 
@@ -55,4 +55,4 @@ Install metadata for marimo lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T07:29:34Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T07:08:00Z._
